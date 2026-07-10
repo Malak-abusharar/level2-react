@@ -1,6 +1,7 @@
 import "./App.css";
 import { useState } from "react";
 import "./theme.css";
+import { FaRegSun, FaMoon } from "react-icons/fa6";
 function App() {
   const [feild, setField] = useState("react");
   const [level, setLevel] = useState("senoir");
@@ -28,21 +29,31 @@ function App() {
         Counter {counter}
       </button>
       <br /> <br />
-      <button style={{marginRight: "20px"}}
-      onClick={() => {
-        setTheme("dark")
-      }
-      }>Dark</button>
-      <button style={{marginRight: "20px"}}
-      onClick={() => {
-        setTheme("light")
-      }
-      }>Light</button>
-
-      <button  onClick={() => {
-        setTheme("pink")
-      }
-      }>Pink</button>
+  <div>
+        <button style={{marginRight: "20px"}}
+        onClick={() => {
+          setTheme("dark")
+        }
+        }>Dark</button>
+        <button style={{marginRight: "20px"}}
+        onClick={() => {
+          setTheme("light")
+        }
+        }>Light</button>
+    
+        <button  onClick={() => {
+          setTheme("pink")
+        }
+        }>Pink</button>
+  </div>
+   <div>
+          <button style={{marginTop: "30px"}}
+          onClick={() => {
+            setTheme(theme === "dark" ? "light" : "dark")
+          }
+          }> {theme === "dark" ? <FaRegSun /> : <FaMoon/>}
+          </button>
+        </div>
     </div>
   );
 }

@@ -1,3 +1,11 @@
+.App{
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
 .App.dark{
 background-color: black;
 color: white;
