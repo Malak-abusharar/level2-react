@@ -2,7 +2,7 @@ import "./App.css";
 import { useReducer } from 'react';
 import "./theme.css";
 import { FaRegSun, FaMoon } from "react-icons/fa6";
-
+import { Link } from "react-router-dom";
 const initialScore = {field: "React" , level: "mid", count: 0 , theme :"light"}
 
 const reducer = (state, action) => {
@@ -62,6 +62,10 @@ function App() {
              {Data.theme === "light" ? <FaMoon /> : <FaRegSun />}
           </button>
         </div>
+        <br /> <br />
+        <button>
+          <Link to="/Home">Go to Home</Link>
+        </button>
     </div>
   );
 }
